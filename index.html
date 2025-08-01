@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="Calculadora">
+        <input type="text" id="pantalla" readonly>
+        <div class="botones">
+            <button class="btn" id="c" onclick="limpiar ()">C</button>
+            <button class="btn" id="borrar">←</button>
+            <button class="btn" id="dividir" onclick="agregar ('/')">/</button>
+            <button class="btn" id="multiplicar" onclick="agregar ('*')">*</button>
+            <button class="btn" id="7" onclick="agregar ('7')">7</button>
+            <button class="btn" id="8" onclick="agregar ('8')">8</button>
+            <button class="btn" id="9" onclick="agregar ('9')">9</button>
+            <button class="btn" id="sumar" onclick="agregar ('+')">+</button>
+            <button class="btn" id="4" onclick="agregar ('4')">4</button>
+            <button class="btn" id="5" onclick="agregar ('5')">5</button>
+            <button class="btn" id="6" onclick="agregar ('6')">6</button>
+            <button class="btn" id="restar" onclick="agregar ('-')">-</button>
+            <button class="btn" id="1" onclick="agregar ('1')">1</button>
+            <button class="btn" id="2" onclick="agregar ('2')">2</button>
+            <button class="btn" id="3" onclick="agregar ('3')">3</button>
+            <button class="btn" id="=" onclick="calcular ()">=</button>
+            <button class="btn" id="0" onclick="agregar ('0')">0</button>
+            <button class="btn" id="00" onclick="agregar ('00')">00</button>
+            <button class="btn" id="%" onclick="agregar ('%')">%</button>
+        </div>
+
+    </div>
+    <script src="java.js"></script> 
+</body>
+</html>
